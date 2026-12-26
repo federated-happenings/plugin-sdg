@@ -1,0 +1,14 @@
+[plugin]
+name = "sdg-check"
+title = "SDG-Check"
+description = "Sagt dazu, um welche der 17 Nachhaltigkeitsziele es bei einem Event geht, und woran es das erkennt."
+version = "0.1.0"
+kind = "enrichment"
+api = 1
+source = "https://github.com/federated-happenings/plugin-sdg"
+
+[reads]
+fields = ["title", "description", "type"]
+
+[writes]
+namespace = "sdg"

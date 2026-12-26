@@ -1,0 +1,16 @@
+{
+  "name": "happenings-plugin-sdg",
+  "version": "0.1.0",
+  "description": "Notes which of the UN's Sustainable Development Goals an event is about",
+  "license": "AGPL-3.0-or-later",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "asc assembly/index.ts -o build/sdg.wasm --transform json-as/transform --runtime stub --use abort= -O3z --converge --noAssert && node scripts/manifest.mjs manifest.toml build/sdg.wasm",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.28.18",
+    "json-as": "^2.1.0"
+  }
+}
